@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Han Cloud Technology">
+  <title>Han Cloud Technology</title>
+  <rect width="64" height="64" rx="16" fill="#243129"/>
+  <path d="M19 45V30M45 45V30M19 37.5h26" fill="none" stroke="#F5F0E6" stroke-width="4.5" stroke-linecap="round"/>
+  <path d="M17 24.5a15 15 0 0 1 30 0" fill="none" stroke="#A6B27F" stroke-width="4.5" stroke-linecap="round"/>
+</svg>

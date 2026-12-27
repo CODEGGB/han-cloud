@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://codeggb.github.io/han-cloud/sitemap.xml
